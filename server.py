@@ -35,7 +35,6 @@ def handle_client(client, address):
 
 def main():
     with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as server:
-        server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
         server.bind(ADDRESS)
         server.listen(1)
         print("Сантьев_26. Сервер запущен", ADDRESS)
